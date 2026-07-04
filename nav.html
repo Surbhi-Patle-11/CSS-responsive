@@ -10,9 +10,9 @@
         display: flex;
        justify-content: space-between;
        align-items: center;
-      
+      width: 100%;
         background-color: rgb(14, 168, 168);
-        height: 40px;
+        min-height: 40px;
         padding: 30px;
        
     }
@@ -38,6 +38,7 @@ font-weight: 50px;
     .nav-links ul li a{
         text-decoration: none;
         color: black;
+
         
        
     }
@@ -54,11 +55,65 @@ font-weight: 50px;
         font-size: 25px;
         font-style: italic;
     }
+    .humberger{
+        color: white;
+        font-size: 30px;
+        display: none;
+    }
+    .checkb{
+        display: none;
+    }
+
+    @media screen and (max-width: 768px) {
+
+        .nav-links ul{
+            gap: 10px;
+            flex-wrap: wrap;
+           cursor:pointer;
+          
+           flex-direction: column;
+           justify-content: center;
+           display: none;
+           padding: 8px;
+           font-size: 20px;
+        }
+
+        .b{
+            flex-wrap: wrap;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            min-height: 100%;
+            padding: 15px;
+           
+          
+        }
+        h2{
+            margin-left: 10px;
+        }
+        .humberger{
+            display: block;
+            
+            
+        }
+        .checkb{
+            display: none;
+        }
+        
+        .checkb:checked~.nav-links ul{
+            display: flex;
+            cursor: pointer;
+        }
+    }
 </style>
 <body>
     <header>
         <div class="b">
             <h2>world-war</h2>
+            <input type="checkbox" id="check" class="checkb">
+           <label for="check" class="humberger"> &#9776;</label>
            <div class="nav-links">
              <ul>
                 <li><a href="#">home</a></li>
