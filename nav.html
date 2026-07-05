@@ -8,12 +8,15 @@
 <style>
     .b{
         display: flex;
-       justify-content: space-between;
-       align-items: center;
+        justify-content: space-between;
+        align-items: center;
+      
       width: 100%;
         background-color: rgb(14, 168, 168);
         min-height: 40px;
-        padding: 30px;
+        padding: 10px;
+        border: 1px solid black;
+        
        
     }
     *{
@@ -42,6 +45,12 @@ font-weight: 50px;
         
        
     }
+    .top{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
      ul li:hover{
         text-decoration: underline white;
         font-weight: bolder;
@@ -68,27 +77,39 @@ font-weight: 50px;
 
         .nav-links ul{
             gap: 10px;
-            flex-wrap: wrap;
-           cursor:pointer;
+             display: none;
           
+          list-style: none;
+          width: 100%;
            flex-direction: column;
-           justify-content: center;
-           display: none;
-           padding: 8px;
+           text-align: center;
+         justify-content: center;
+           align-items:center;
+          margin-top: 5px;
+          
+           padding: 10px;
            font-size: 20px;
+           margin-left: 50px;
+           
         }
+        li:hover{
+            background-color: aliceblue;
+        }
+        
 
         .b{
             flex-wrap: wrap;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            gap: 20px;
-            min-height: 100%;
-            padding: 15px;
+            
+            
            
           
+        }
+        .top{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+           
+            width: 100%;
         }
         h2{
             margin-left: 10px;
@@ -104,16 +125,22 @@ font-weight: 50px;
         
         .checkb:checked~.nav-links ul{
             display: flex;
+           
             cursor: pointer;
         }
+        .checkb:checked~.humberger{
+           
+        }
+        
     }
 </style>
 <body>
     <header>
         <div class="b">
-            <h2>world-war</h2>
-            <input type="checkbox" id="check" class="checkb">
-           <label for="check" class="humberger"> &#9776;</label>
+             <input type="checkbox" id="check" class="checkb">
+           <div class="top"> <h2>world-war</h2>
+           
+           <label for="check" class="humberger"> &#9776;</label></div>
            <div class="nav-links">
              <ul>
                 <li><a href="#">home</a></li>
